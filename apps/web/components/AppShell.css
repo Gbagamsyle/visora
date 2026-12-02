@@ -162,7 +162,7 @@
   .app-nav { grid-template-columns:repeat(6,1fr); gap:2px; margin:0; }
   .app-nav a { height:52px; flex-direction:column; justify-content:center; gap:3px; padding:0 2px; font-size:9px; }
   .app-nav a span { max-width:58px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-  .app-topbar { padding:0 16px; }
+  .app-topbar { height:64px; padding:0 16px; }
   .search-box { width:min(300px,55vw); }
   .search-box kbd { display:none; }
   .app-content { width:min(100% - 32px,1220px); }
@@ -215,3 +215,52 @@
 /* Visora AI conversation interface styles */
 .ai-alert{margin-bottom:12px}.ai-chat-card{justify-content:flex-start}.ai-chat-toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.ai-chat-toolbar .button{min-height:38px;padding-inline:12px}.ai-delete-button{width:38px;height:38px;display:grid;place-items:center;border:1px solid #eccbcb;border-radius:10px;background:#fff7f7;color:#b84242}.ai-chat-loading{display:grid;gap:10px;width:min(620px,100%);margin:auto}.ai-chat-loading .skeleton{height:54px}.ai-message-list{flex:1;width:min(720px,100%);display:flex;flex-direction:column;gap:12px;margin:4px auto 16px;overflow-y:auto}.ai-message{max-width:82%;display:flex;align-items:flex-start;gap:8px}.ai-message p{white-space:pre-wrap;margin:0;font-size:12px;line-height:1.65}.ai-message-assistant{align-self:flex-start}.ai-message-assistant>div{border:1px solid #e3ebeb;border-radius:4px 14px 14px 14px;background:#fff;padding:12px 14px}.ai-message-user{align-self:flex-end}.ai-message-user>div{border-radius:14px 4px 14px 14px;background:#e7f4f1;padding:11px 14px;color:#21474d}.ai-message-mark{width:30px;height:30px;display:grid;place-items:center;flex:0 0 auto;border-radius:9px;background:#17847d;color:#fff}.ai-citations{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;border-top:1px solid #edf1f1;padding-top:9px}.ai-citations strong{width:100%;color:#7f9092;font-size:9px}.ai-citations a,.ai-citations span{display:flex;align-items:center;gap:4px;border-radius:999px;background:#edf7f5;padding:5px 8px;color:#17847d;font-size:9px;text-decoration:none}.ai-thinking{color:#879797;font-size:11px}.ai-chat-empty{flex:1;display:flex;flex-direction:column;justify-content:center}
 .ai-markdown{min-width:0}.ai-markdown h3{margin:10px 0 7px;color:#173746;font-size:14px;line-height:1.35}.ai-markdown h3:first-child{margin-top:0}.ai-markdown p{margin:6px 0}.ai-markdown strong{color:#173746}.ai-markdown ul,.ai-markdown ol{margin:7px 0 10px;padding-left:21px}.ai-markdown li{margin:4px 0;padding-left:2px;line-height:1.55}.ai-markdown code{border-radius:5px;background:#edf5f4;padding:2px 5px;color:#174c66;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em}.ai-markdown hr{border:0;border-top:1px solid #e7eeee;margin:12px 0}
+@supports(padding: env(safe-area-inset-top)) {
+  @media(max-width:900px) {
+    .app-topbar {
+      height: calc(64px + env(safe-area-inset-top));
+      padding-top: env(safe-area-inset-top);
+      min-width: 0;
+    }
+
+    .app-main,
+    .app-content {
+      min-width: 0;
+    }
+
+    .topbar-actions {
+      flex: 0 0 auto;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .search-box,
+    .topbar-actions .icon-button,
+    .topbar-actions .avatar,
+    .topbar-actions .topbar-profile {
+      max-width: 100%;
+    }
+  }
+
+  @media(max-width:560px) {
+    .app-topbar {
+      height: calc(58px + env(safe-area-inset-top));
+      gap: 8px;
+    }
+
+    .topbar-actions {
+      gap: 4px;
+    }
+
+    .topbar-actions .icon-button,
+    .topbar-actions .avatar {
+      width: 36px;
+      height: 36px;
+    }
+
+    .search-box {
+      min-width: 0;
+      height: 38px;
+    }
+  }
+}
