@@ -144,3 +144,9 @@
 :root[data-theme="dark"] .status-archived {
   border-color: #294047 !important;
 }
+
+:root[data-theme="dark"] .learn-submission-row {
+  border: 1px solid #294047 !important;
+  border-radius: 10px;
+  background: #14242B !important;
+}
