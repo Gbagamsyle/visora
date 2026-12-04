@@ -21,3 +21,36 @@
     font-size:9px;
   }
 }
+.practice-catalog .learn-empty,
+.practice-history .learn-empty{
+  display:grid;
+  align-content:center;
+  justify-items:center;
+  min-height:210px;
+  border:1px dashed #d5e1e1;
+  border-radius:12px;
+  background:rgba(255,255,255,.65);
+  padding:28px;
+  text-align:center;
+}
+.practice-catalog .learn-empty>span,
+.practice-history .learn-empty>span{
+  width:44px;
+  height:44px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:#eaf6f3;
+  color:#16827c;
+}
+.practice-catalog .learn-empty h3,
+.practice-history .learn-empty h3{
+  margin:12px 0 5px;
+  font-size:14px;
+}
+.practice-catalog .learn-empty p,
+.practice-history .learn-empty p{
+  margin:0;
+  color:var(--muted);
+  font-size:11px;
+}
