@@ -8,4 +8,49 @@
 .learn-action-message{margin:0 0 10px;border:1px solid #cfe7df;border-radius:9px;background:#f1faf6;padding:9px 11px;color:#28755e;font-size:11px}.learn-action-message.error{border-color:#eccaca;background:#fff5f5;color:#a34343}
 .learn-submissions{margin-top:24px;border:1px solid #e3ebeb;border-radius:14px;background:#fff;padding:18px}.learn-submissions .learn-library-heading{margin-bottom:5px}.learn-submission-row{display:grid;grid-template-columns:36px minmax(0,1fr) auto;align-items:center;gap:10px;border-top:1px solid #edf1f1;padding:11px 0}.submission-file-icon{width:32px;height:32px;display:grid;place-items:center;border-radius:9px;background:#edf7f4;color:#16827c}.learn-submission-row>div{display:grid;gap:3px;min-width:0}.learn-submission-row>div strong{overflow:hidden;color:#29444d;font-size:11px;text-overflow:ellipsis;white-space:nowrap}.learn-submission-row>div span,.learn-submission-row>div small{color:#849295;font-size:9px}.learn-submission-row>div small{color:#a64b4b}.submission-status{border-radius:999px;padding:5px 8px;font-size:8px;font-weight:800;text-transform:capitalize;white-space:nowrap}.status-pending-review{background:#fff5df;color:#9a6b1f}.status-approved{background:#eaf7f0;color:#267b59}.status-rejected{background:#fff0f0;color:#a34141}.status-archived{background:#f1f3f3;color:#69797d}
 @media(max-width:900px){.learn-library-actions{flex-wrap:wrap}.learn-library-actions .learn-search{min-width:160px}.learn-submit-form{padding:15px}.learn-resource-tabs button{padding-inline:9px}.learn-material-tools{flex-wrap:wrap}.learn-material-search{width:min(230px,34vw)}}
-@media(max-width:560px){.learn-library-actions{width:100%;justify-content:stretch}.learn-library-actions .learn-search{min-width:0}.learn-library-actions .learn-upload{padding-inline:10px;font-size:0}.learn-library-actions .learn-upload svg{margin:0}.learn-submit-grid{grid-template-columns:1fr;gap:10px}.learn-submit-description{grid-column:auto}.learn-submit-footer{align-items:flex-start;flex-direction:column}.learn-submit-footer .button{width:100%}.learn-resource-tabs{align-self:flex-start}.learn-material-tools{width:100%;justify-content:space-between}.learn-material-search{width:100%;flex:1}.learn-submissions{padding:14px}.learn-submission-row{grid-template-columns:32px minmax(0,1fr) auto;gap:8px}.submission-status{padding:4px 6px;font-size:7px}}
+@media(max-width:560px){.learn-library-actions{width:100%;justify-content:stretch}.learn-library-actions .learn-search{min-width:0}.learn-library-actions .learn-upload{padding-inline:10px;font-size:0}.learn-library-actions .learn-upload svg{margin:0}.learn-submit-grid{grid-template-columns:1fr;gap:10px}.learn-submit-description{grid-column:auto}.learn-submit-footer{align-items:flex-start;flex-direction:column}.learn-submit-footer .button{width:100%}.learn-resource-tabs{align-self:flex-start}.learn-material-tools{width:100%;justify-content:space-between}.learn-material-search{width:100%;flex:1}.learn-submissions{padding:14px}.learn-submission-row{grid-template-columns:32px minmax(0,1fr) auto;gap:8px}.submission-status{padding:4px 6px;font-size:7px}
+}
+@media(max-width:560px){
+  .learn-library > .learn-library-heading{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    gap:12px;
+  }
+  .learn-library > .learn-library-heading > div:first-child{
+    min-width:0;
+  }
+  .learn-library > .learn-library-heading h2{
+    font-size:22px;
+  }
+  .learn-library .learn-library-actions{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    gap:8px;
+  }
+  .learn-library .learn-library-actions .learn-search{
+    width:100%;
+    min-width:0;
+  }
+  .learn-library .learn-library-actions .learn-upload{
+    width:100%;
+    min-height:40px;
+    justify-content:center;
+    font-size:11px;
+  }
+  .learn-library .learn-filter-row{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:7px;
+    overflow:visible;
+  }
+  .learn-library .learn-filter-row button{
+    min-width:0;
+    min-height:40px;
+    padding:7px 9px;
+    line-height:1.3;
+    white-space:normal;
+  }
+  .learn-library .learn-filter-row button:last-child{
+    grid-column:1/-1;
+  }
+}
