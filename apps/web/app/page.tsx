@@ -40,7 +40,7 @@ export default function HomePage() {
         </div>
       </header>
 
-      <main>
+      <main className="landing-main">
         <section className="landing-hero" id="platform">
           <div className="landing-hero-decoration decoration-left" aria-hidden="true"><span /><span /><span /></div>
           <div className="landing-hero-decoration decoration-right" aria-hidden="true"><span /><span /><span /></div>
@@ -63,7 +63,7 @@ export default function HomePage() {
 
         <section className="landing-section feature-section">
           <div className="landing-container">
-            <div className="premium-section-heading">
+            <div className="landing-section-heading">
               <div><span className="section-eyebrow">The Visora platform</span><h2>Everything you need to move forward.</h2></div>
               <p>Organised around real academic needs, Visora brings learning, preparation and student connection into one focused experience.</p>
             </div>
@@ -98,7 +98,7 @@ export default function HomePage() {
 
         <section className="landing-section how-section" id="how-it-works">
           <div className="landing-container">
-            <div className="premium-section-heading centred">
+            <div className="landing-section-heading centred">
               <div><span className="section-eyebrow">How Visora works</span><h2>Three steps from setup to study.</h2></div>
             </div>
             <div className="process-grid">
@@ -140,7 +140,7 @@ export default function HomePage() {
 
         <section className="landing-section university-section">
           <div className="landing-container">
-            <div className="premium-section-heading">
+            <div className="landing-section-heading">
               <div><span className="section-eyebrow">University communities</span><h2>Find your academic circle.</h2></div>
               <p>Designed to grow across Nigerian universities, beginning with a focused Optometry experience.</p>
             </div>

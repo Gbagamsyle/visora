@@ -49,7 +49,7 @@
     border-radius: 9px;
     background: transparent;
     padding: 3px 2px;
-    color: #7a8b8f;
+    color: #718186;
     box-shadow: none;
     font-size: 8.5px;
     font-weight: 700;
@@ -64,8 +64,8 @@
 
   .app-shell .app-sidebar .app-nav a.active {
     border: 0;
-    background: #edf7f4;
-    color: #087E8B;
+    background: #f0f8f6;
+    color: #174c66;
     box-shadow: none;
   }
 
@@ -75,13 +75,13 @@
     border: 0;
     border-radius: 9px;
     background: transparent;
-    color: #7a8b8f;
+    color: #708387;
     box-shadow: none;
   }
 
   .app-shell .app-sidebar .app-nav a.active .nav-icon-wrap {
     border: 0;
-    background: #dfeeea;
+    background: #e2f3ef;
     color: #087E8B;
     box-shadow: none;
   }
