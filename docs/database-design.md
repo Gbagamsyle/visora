@@ -1,6 +1,6 @@
 # Database Design
 
-Visora uses PostgreSQL with Prisma. The initial schema separates reusable courses from course offerings and keeps the question bank independent from assessments.
+Visóra uses PostgreSQL with Prisma. The initial schema separates reusable courses from course offerings and keeps the question bank independent from assessments.
 
 ## Core domains
 

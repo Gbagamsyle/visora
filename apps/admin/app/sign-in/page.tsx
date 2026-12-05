@@ -5,14 +5,14 @@ export default function AdminSignInPage() {
   return (
     <main className="admin-auth-layout">
       <section className="admin-auth-panel">
-        <Link href="/" className="admin-auth-brand" aria-label="Visora admin home">
-          <span> <img className="admin-logo-mark" src="/assets/images/visora.png" alt="Visora" /></span>
-          <div><strong>Visora</strong><small>Administration</small></div>
+        <Link href="/" className="admin-auth-brand" aria-label="Visóra admin home">
+          <span> <img className="admin-logo-mark" src="/assets/images/visora.png" alt="Visóra" /></span>
+          <div><strong>Visóra</strong><small>Administration</small></div>
         </Link>
 
         <div className="admin-auth-card">
           <p className="admin-eyebrow">SECURE ADMIN ACCESS</p>
-          <h1>Sign in to manage Visora</h1>
+          <h1>Sign in to manage Visóra</h1>
           <p>Use your Clerk account and accept an administrator invitation first. You can remain a student and also hold a separate administrator role.</p>
           <SignIn
             forceRedirectUrl="/"
@@ -30,7 +30,7 @@ export default function AdminSignInPage() {
           />
         </div>
 
-        <span className="admin-auth-copy">© 2026 Visora · Restricted platform access</span>
+        <span className="admin-auth-copy">© 2026 Visóra · Restricted platform access</span>
       </section>
 
       <aside className="admin-auth-feature">

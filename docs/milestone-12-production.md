@@ -88,7 +88,7 @@ pnpm db:deploy
 
 Railway's API service runs `pnpm release:migrate` as a pre-deploy command after the image is built and before traffic switches. Confirm this command has `DATABASE_URL` and Prisma CLI access; it runs once per API deploy. Confirm a restorable Neon backup/branch before first launch and rehearse the provider's restore/rollback procedure.
 
-The migration `20261129150000_seed_system_roles` idempotently creates required system roles. Do not run `pnpm db:seed` in production: it adds development starter university/program data. After the first user signs up and their Visora user is provisioned, use the protected admin bootstrap flow once, then remove `ADMIN_BOOTSTRAP_SECRET` from Railway.
+The migration `20261129150000_seed_system_roles` idempotently creates required system roles. Do not run `pnpm db:seed` in production: it adds development starter university/program data. After the first user signs up and their Visóra user is provisioned, use the protected admin bootstrap flow once, then remove `ADMIN_BOOTSTRAP_SECRET` from Railway.
 
 ## Storage
 

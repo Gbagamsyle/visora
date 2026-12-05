@@ -63,7 +63,7 @@ export default function ContinuePage() {
   return (
     <main style={{ minHeight: "100vh", display: "grid", placeItems: "center", padding: 24 }}>
       <section className="card" style={{ width: "min(440px, 100%)", padding: 32, textAlign: "center" }}>
-        <img className="app-logo-mark app-logo-mark-large" src="/assets/images/visora.png" alt="Visora" />
+        <img className="app-logo-mark app-logo-mark-large" src="/assets/images/visora.png" alt="Visóra" />
         <h1 style={{ margin: "20px 0 8px" }}>{error ? "Couldn't load your account" : "Welcome back"}</h1>
         <p style={{ color: "var(--muted)" }} role={error ? "alert" : undefined}>
           {error || "Taking you to the right place…"}

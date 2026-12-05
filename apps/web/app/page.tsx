@@ -24,9 +24,9 @@ export default function HomePage() {
     <>
       <header className="landing-header">
         <div className="landing-container landing-header-inner">
-          <Link className="landing-wordmark" href="/" aria-label="Visora home">
+          <Link className="landing-wordmark" href="/" aria-label="Visóra home">
             <span className="landing-mark"><img src="/assets/images/visora.png" alt="" /></span>
-            <span>Visora</span>
+            <span>Visóra</span>
           </Link>
           <nav className="landing-nav" aria-label="Primary navigation">
             <a href="#platform">Platform</a>
@@ -47,11 +47,11 @@ export default function HomePage() {
           <div className="landing-container landing-hero-grid">
             <div className="landing-hero-copy">
               <div className="hero-kicker"><span /> One academic space. Every study need.</div>
-              <h1>Connect, Learn<br />and <span>Grow</span> with Visora</h1>
+              <h1>Connect, Learn<br />and <span>Grow</span> with Visóra</h1>
               <p className="hero-lead">A clearer way to find course resources, prepare for exams and learn alongside students across your university.</p>
               <div className="landing-hero-actions">
                 <LandingAuthLink className="landing-button landing-button-primary" signedOutHref="/register" signedInLabel={<>Go to my dashboard <Icon type="arrow" /></>}>Start learning <Icon type="arrow" /></LandingAuthLink>
-                <a className="landing-button landing-button-outline" href="#platform">Explore Visora</a>
+                <a className="landing-button landing-button-outline" href="#platform">Explore Visóra</a>
               </div>
               <div className="hero-proof">
                 <div className="proof-avatars"><span>IO</span><span>AM</span><span>UE</span></div>
@@ -64,8 +64,8 @@ export default function HomePage() {
         <section className="landing-section feature-section">
           <div className="landing-container">
             <div className="landing-section-heading">
-              <div><span className="section-eyebrow">The Visora platform</span><h2>Everything you need to move forward.</h2></div>
-              <p>Organised around real academic needs, Visora brings learning, preparation and student connection into one focused experience.</p>
+              <div><span className="section-eyebrow">The Visóra platform</span><h2>Everything you need to move forward.</h2></div>
+              <p>Organised around real academic needs, Visóra brings learning, preparation and student connection into one focused experience.</p>
             </div>
 
             <div className="feature-mosaic">
@@ -83,7 +83,7 @@ export default function HomePage() {
 
               <article className="premium-feature feature-lavender">
                 <div className="feature-top"><span className="feature-index">03</span><span className="feature-icon"><Icon type="ai" /></span></div>
-                <div><h3>Ask Visora AI</h3><p>Get thoughtful explanations and academic support when a difficult concept needs another perspective.</p></div>
+                <div><h3>Ask Visóra AI</h3><p>Get thoughtful explanations and academic support when a difficult concept needs another perspective.</p></div>
                 <div className="feature-mini-preview ai-preview"><span /><span /></div>
               </article>
 
@@ -99,7 +99,7 @@ export default function HomePage() {
         <section className="landing-section how-section" id="how-it-works">
           <div className="landing-container">
             <div className="landing-section-heading centred">
-              <div><span className="section-eyebrow">How Visora works</span><h2>Three steps from setup to study.</h2></div>
+              <div><span className="section-eyebrow">How Visóra works</span><h2>Three steps from setup to study.</h2></div>
             </div>
             <div className="process-grid">
               {[['01','Create your account','Set up your student profile and academic details.'],['02','Enter your academic space','Choose your university, programme and current level.'],['03','Learn, practice and connect','Access resources, prepare for tests and join discussions.']].map(([number,title,copy]) => (
@@ -154,7 +154,7 @@ export default function HomePage() {
               <span className="section-eyebrow">Learn together</span>
               <h2>Knowledge feels lighter when it is shared.</h2>
               <p>Ask questions, exchange resources and follow conversations that help you understand more.</p>
-              <div className="community-actions"><LandingAuthLink className="landing-button landing-button-primary" signedOutHref="/register" signedInHref="/community" signedInLabel={<>Open community <Icon type="arrow" /></>}>Join Visora <Icon type="arrow" /></LandingAuthLink><LandingAuthLink className="landing-button landing-button-outline" signedOutHref="/login" signedInHref="/community" signedInLabel="Learn more">Learn more</LandingAuthLink></div>
+              <div className="community-actions"><LandingAuthLink className="landing-button landing-button-primary" signedOutHref="/register" signedInHref="/community" signedInLabel={<>Open community <Icon type="arrow" /></>}>Join Visóra <Icon type="arrow" /></LandingAuthLink><LandingAuthLink className="landing-button landing-button-outline" signedOutHref="/login" signedInHref="/community" signedInLabel="Learn more">Learn more</LandingAuthLink></div>
             </div>
             <div className="community-visual" aria-hidden="true"><div className="community-card card-a"><span>AM</span><p><b>Visual Optics</b><small>Shared a study note</small></p></div><div className="community-card card-b"><span>IO</span><p><b>Clinical Optics</b><small>Started a discussion</small></p></div><div className="community-card card-c"><span>UE</span><p><b>Ocular Anatomy</b><small>Saved a resource</small></p></div><Sparkles className="community-spark" size={58} strokeWidth={1.5} /></div>
           </div>
@@ -162,17 +162,17 @@ export default function HomePage() {
 
         <section className="final-cta">
           <div className="landing-container final-cta-inner">
-            <div><span className="section-eyebrow">Start with Visora</span><h2>Make your next study<br />session feel clearer.</h2></div>
-            <div><p>Create your academic space and bring everything you need into one place.</p><LandingAuthLink className="landing-button landing-button-light" signedOutHref="/register" signedInLabel={<>Continue to Visora <Icon type="arrow" /></>}>Get started <Icon type="arrow" /></LandingAuthLink></div>
+            <div><span className="section-eyebrow">Start with Visóra</span><h2>Make your next study<br />session feel clearer.</h2></div>
+            <div><p>Create your academic space and bring everything you need into one place.</p><LandingAuthLink className="landing-button landing-button-light" signedOutHref="/register" signedInLabel={<>Continue to Visóra <Icon type="arrow" /></>}>Get started <Icon type="arrow" /></LandingAuthLink></div>
           </div>
         </section>
       </main>
 
       <footer className="landing-footer">
         <div className="landing-container landing-footer-inner">
-          <div><Link className="landing-wordmark" href="/"><span className="landing-mark"><img src="/assets/images/visora.png" alt="" /></span><span>Visora</span></Link><p>Learning, preparation and community for university students.</p></div>
+          <div><Link className="landing-wordmark" href="/"><span className="landing-mark"><img src="/assets/images/visora.png" alt="" /></span><span>Visóra</span></Link><p>Learning, preparation and community for university students.</p></div>
           <nav aria-label="Footer navigation"><Link href="#platform">Platform</Link><Link href="#how-it-works">How it works</Link><Link href="#community">Community</Link><Link href="/login">Sign in</Link></nav>
-          <div className="footer-meta"><span>© 2026 Visora</span><a href="#">Privacy</a><a href="#">Terms</a></div>
+          <div className="footer-meta"><span>© 2026 Visóra</span><a href="#">Privacy</a><a href="#">Terms</a></div>
         </div>
       </footer>
     </>

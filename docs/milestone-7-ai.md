@@ -1,4 +1,4 @@
-# Milestone 7 — Visora AI
+# Milestone 7 — Visóra AI
 
 **Status:** Implemented as an authenticated, enrollment-aware conversational study companion with persisted conversation history, approved-material citations, provider fallback, and clear limitations.
 
@@ -37,11 +37,11 @@
 
 ### 2. Configure Clerk
 
-Set `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`, `CLERK_SECRET_KEY`, and the Clerk redirect variables in `.env`. The AI API requires a valid Clerk bearer token and an existing Visora student account. Academic onboarding is also required for course-specific context.
+Set `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`, `CLERK_SECRET_KEY`, and the Clerk redirect variables in `.env`. The AI API requires a valid Clerk bearer token and an existing Visóra student account. Academic onboarding is also required for course-specific context.
 
 ### 3. Configure an AI provider
 
-Visora AI expects an OpenAI-compatible chat-completions endpoint. Gemini can be configured through Google's OpenAI-compatible endpoint:
+Visóra AI expects an OpenAI-compatible chat-completions endpoint. Gemini can be configured through Google's OpenAI-compatible endpoint:
 
 ```dotenv
 AI_API_URL="https://generativelanguage.googleapis.com/v1beta/openai"
@@ -82,7 +82,7 @@ Confirm that `DATABASE_URL` points to the deployed database and that the migrati
 
 The provider receives the student's active academic context, the titles of approved learning materials, and the most recent conversation messages. It does not receive material file contents or database credentials.
 
-When `AI_API_URL` or `AI_API_KEY` is omitted, Visora AI remains usable in a clearly identified limited mode and does not invent a live model answer. If the provider rejects a request or is unavailable, the response uses an error fallback and the status is persisted with the assistant message.
+When `AI_API_URL` or `AI_API_KEY` is omitted, Visóra AI remains usable in a clearly identified limited mode and does not invent a live model answer. If the provider rejects a request or is unavailable, the response uses an error fallback and the status is persisted with the assistant message.
 
 ## Product limitations
 

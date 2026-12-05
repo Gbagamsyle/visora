@@ -8,8 +8,8 @@ import "./admin-dashboard.css";
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
 
 export const metadata = {
-  title: "Visora Admin",
-  description: "Visora platform administration",
+  title: "Visóra Admin",
+  description: "Visóra platform administration",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {

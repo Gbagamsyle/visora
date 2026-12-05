@@ -1,4 +1,4 @@
-# Visora
+# Visóra
 
 A pnpm monorepo for a Next.js student application, a separate Next.js admin application, a NestJS API, shared TypeScript types, and Prisma database tooling.
 
@@ -33,7 +33,7 @@ pnpm dev:admin
 - `/learn` — learning overview
 - `/profile` — student profile
 - `/notifications` — notification center
-- `/ai` — Visora AI study companion
+- `/ai` — Visóra AI study companion
 
 ## Development services
 
@@ -58,7 +58,7 @@ pnpm db:seed
 
 The Prisma schema has passed `prisma validate` and `prisma format`.
 
-## Visora AI
+## Visóra AI
 
 Add Gemini through its OpenAI-compatible endpoint to `.env`:
 

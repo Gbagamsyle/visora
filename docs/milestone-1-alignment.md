@@ -7,7 +7,7 @@
 
 ### Product mission
 
-Visora is a university-focused academic workspace for Optometry students. It combines learning resources, exam practice, AI-assisted study support, and student community features in one context-aware experience.
+Visóra is a university-focused academic workspace for Optometry students. It combines learning resources, exam practice, AI-assisted study support, and student community features in one context-aware experience.
 
 ### Primary persona
 
@@ -36,7 +36,7 @@ A user may hold multiple roles. Role permissions must be checked by the API, not
 2. Student dashboard
 3. Learning materials and course navigation
 4. Practice and assessment
-5. Visora AI
+5. Visóra AI
 6. Community
 7. Notifications and student profile
 8. Admin operations
@@ -57,7 +57,7 @@ Community and AI remain important differentiators, but learning and assessment c
 - `/home` — dashboard
 - `/learn` — semester, course, topic, and material discovery
 - `/practice` — tests, past questions, results, and flashcards
-- `/ai` — Visora AI conversations
+- `/ai` — Visóra AI conversations
 - `/community` — social feed and discussions
 - `/profile` — student and academic profile
 - `/notifications` — notification center
@@ -298,7 +298,7 @@ The initial Prisma model is suitable as an implementation baseline. It is ready 
 
 ### Brand
 
-- Product name: **Visora**
+- Product name: **Visóra**
 - Circular **V** mark with the full wordmark
 - Positioning: academic clarity, not a generic social network
 

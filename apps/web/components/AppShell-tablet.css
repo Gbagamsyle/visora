@@ -64,7 +64,7 @@
 
   .app-shell .app-sidebar .app-nav a.active {
     border: 0;
-    background: #f0f8f6;
+    background: #dff4f2;
     color: #174c66;
     box-shadow: none;
   }
@@ -81,7 +81,7 @@
 
   .app-shell .app-sidebar .app-nav a.active .nav-icon-wrap {
     border: 0;
-    background: #e2f3ef;
+    background: transparent;
     color: #087E8B;
     box-shadow: none;
   }
@@ -109,7 +109,7 @@
   }
 
   :root[data-theme="dark"] .app-shell .app-sidebar .app-nav a.active {
-    background: #173137;
+    background: #1A3A3D;
     color: #9DDED4;
   }
 
@@ -119,7 +119,7 @@
   }
 
   :root[data-theme="dark"] .app-shell .app-sidebar .app-nav a.active .nav-icon-wrap {
-    background: #244448;
+    background: transparent;
     color: #9DDED4;
   }
 }

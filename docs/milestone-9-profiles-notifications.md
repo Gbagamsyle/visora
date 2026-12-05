@@ -27,7 +27,7 @@
 - `GET /profile/notifications`
 - `PUT /profile/notifications/read`
 
-All routes require Clerk authentication and a provisioned Visora user.
+All routes require Clerk authentication and a provisioned Visóra user.
 
 ## Migration
 

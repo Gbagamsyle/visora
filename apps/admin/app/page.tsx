@@ -36,7 +36,7 @@ const sectionDescriptions: Record<string, string> = {
   "Question Bank": "Build and maintain the practice content students rely on.",
   Users: "Review member accounts, profiles, and academic enrollment.",
   Roles: "Control administrator access and keep permissions intentional.",
-  Audit: "Follow important changes and moderation actions across Visora.",
+  Audit: "Follow important changes and moderation actions across Visóra.",
 };
 
 const metricIcons: Record<string, LucideIcon> = {
@@ -109,7 +109,7 @@ export default function AdminHome() {
       const provisionResponse = await fetch(`${apiUrl}/users/provision`, { method: "POST", headers });
       if (!provisionResponse.ok) {
         const result = await provisionResponse.json().catch(() => null) as { message?: string } | null;
-        throw new Error(result?.message || "Could not provision your Visora account.");
+        throw new Error(result?.message || "Could not provision your Visóra account.");
       }
 
       const response = await fetch(`${apiUrl}/users/admin-bootstrap`, {
@@ -153,7 +153,7 @@ export default function AdminHome() {
   return (
     <main className="admin-shell">
       <aside className="admin-sidebar">
-        <div className="admin-brand"><img className="admin-logo-mark" src="/assets/images/visora.png" alt="Visora" /><div><strong>Visora</strong><small>Administration</small></div></div>
+        <div className="admin-brand"><img className="admin-logo-mark" src="/assets/images/visora.png" alt="Visóra" /><div><strong>Visóra</strong><small>Administration</small></div></div>
         <nav className="admin-nav" aria-label="Admin navigation">
           {(["Workspace", "Governance"] as const).map((group) => (
             <div className="admin-nav-group" key={group}>
@@ -182,7 +182,7 @@ export default function AdminHome() {
         </header>
 
         <div className="admin-content">
-          <header className="admin-page-heading"><div><p className="admin-eyebrow"><Sparkles size={13} /> VISORA ADMINISTRATION</p><h1>{tab === "Overview" ? `Good afternoon, ${user?.firstName || "Administrator"}` : tab}<span className="admin-heading-period">.</span></h1><span>{tab === "Overview" ? "Here’s what’s happening across your platform today." : sectionDescriptions[tab] || `Review and manage ${tab.toLowerCase()} across Visora.`}</span></div><button type="button" className="admin-primary-button" onClick={load} disabled={loading}><RefreshCw size={15} className={loading ? "admin-spin" : ""} />{loading ? "Refreshing" : "Refresh data"}</button></header>
+          <header className="admin-page-heading"><div><p className="admin-eyebrow"><Sparkles size={13} /> VISÓRA ADMINISTRATION</p><h1>{tab === "Overview" ? `Good afternoon, ${user?.firstName || "Administrator"}` : tab}<span className="admin-heading-period">.</span></h1><span>{tab === "Overview" ? "Here’s what’s happening across your platform today." : sectionDescriptions[tab] || `Review and manage ${tab.toLowerCase()} across Visóra.`}</span></div><button type="button" className="admin-primary-button" onClick={load} disabled={loading}><RefreshCw size={15} className={loading ? "admin-spin" : ""} />{loading ? "Refreshing" : "Refresh data"}</button></header>
 
           {error && error !== "Administrator role required" && <div className="admin-alert" role="alert"><strong>Unable to complete the request</strong><p>{error}</p></div>}
 
@@ -190,7 +190,7 @@ export default function AdminHome() {
             <section className="admin-panel" style={{ maxWidth: 620, margin: "48px auto", padding: 28 }}>
               <p className="admin-eyebrow">ADMIN ACCESS SETUP</p>
               <h2 style={{ margin: "8px 0" }}>This account does not have an administrator role</h2>
-              <p style={{ color: "var(--muted)", lineHeight: 1.6 }}>If this is the first administrator for Visora, enter the one-time bootstrap secret configured on the API. This works only before the first super administrator is created. Otherwise, ask an existing administrator to invite your account.</p>
+              <p style={{ color: "var(--muted)", lineHeight: 1.6 }}>If this is the first administrator for Visóra, enter the one-time bootstrap secret configured on the API. This works only before the first super administrator is created. Otherwise, ask an existing administrator to invite your account.</p>
               <form onSubmit={(event) => void bootstrapFirstAdmin(event)} style={{ display: "grid", gap: 12, marginTop: 20 }}>
                 <label style={{ display: "grid", gap: 6, fontSize: 13, fontWeight: 700 }}>
                   One-time bootstrap secret
@@ -222,7 +222,7 @@ export default function AdminHome() {
           ) : tab === "Community" ? (
             <section className="admin-panel"><div className="admin-panel-heading"><div><p className="admin-eyebrow">COMMUNITY MODERATION</p><h2>Reported posts</h2></div><span className="admin-count">{reports.length} reports</span></div>{reports.length ? <div className="admin-table">{reports.map((item) => <article key={item.id}><span className="admin-row-icon"><MessageSquare size={17} /></span><div className="admin-row-main"><strong>{item.reason}</strong><p>{item.post?.content || item.description || "Reported community item"}</p></div><span className={`admin-status ${item.status.toLowerCase()}`}>{item.status}</span><div className="admin-actions">{item.status === "PENDING" ? <><button type="button" className="approve" onClick={() => updateReport(item.id, "RESOLVED")}>Resolve</button><button type="button" className="reject" onClick={() => updateReport(item.id, "DISMISSED")}>Dismiss</button></> : <span className="admin-complete">Complete</span>}</div></article>)}</div> : <div className="admin-empty">No community reports.</div>}</section>
           ) : (
-            <section className="admin-panel admin-placeholder"><span className="admin-placeholder-icon"><ActiveSectionIcon size={25} strokeWidth={1.7} /></span><div><p className="admin-eyebrow">{tab.toUpperCase()}</p><h2>{tab}</h2><p>{sectionDescriptions[tab] || `Review and manage ${tab.toLowerCase()} across Visora.`}</p><span className="admin-placeholder-note">This workspace is ready for its next management tools.</span></div></section>
+            <section className="admin-panel admin-placeholder"><span className="admin-placeholder-icon"><ActiveSectionIcon size={25} strokeWidth={1.7} /></span><div><p className="admin-eyebrow">{tab.toUpperCase()}</p><h2>{tab}</h2><p>{sectionDescriptions[tab] || `Review and manage ${tab.toLowerCase()} across Visóra.`}</p><span className="admin-placeholder-note">This workspace is ready for its next management tools.</span></div></section>
           )}
         </div>
       </section>

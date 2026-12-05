@@ -95,7 +95,7 @@ export class AiService {
         : "I can begin the conversation, but a live AI provider is not configured and academic onboarding is incomplete. Complete onboarding before requesting course-specific support.";
     } else {
       try {
-        const system = `You are Visora AI, an optometry study companion. Be accurate, detailed where the question requires detail, and student-safe.
+        const system = `You are Visóra AI, an optometry study companion. Be accurate, detailed where the question requires detail, and student-safe.
 
 Formatting requirements:
 - Organize answers with clear Markdown headings (##) and short sections.
@@ -121,7 +121,7 @@ Approved material titles: ${JSON.stringify(citationJson)}`;
       } catch (error) {
         status = "ERROR";
         errorMessage = error instanceof Error ? error.message : "AI provider unavailable";
-        answer = "Visora AI is temporarily unavailable. Please try again shortly. For important academic or clinical details, verify against approved course materials.";
+        answer = "Visóra AI is temporarily unavailable. Please try again shortly. For important academic or clinical details, verify against approved course materials.";
       }
     }
 

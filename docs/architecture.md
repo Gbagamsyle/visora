@@ -1,6 +1,6 @@
-# Visora Architecture
+# Visóra Architecture
 
-Visora is a pnpm monorepo containing a Next.js web application and a NestJS API.
+Visóra is a pnpm monorepo containing a Next.js web application and a NestJS API.
 
 - `apps/web`: browser-facing application using the Next.js App Router
 - `apps/api`: HTTP API organized by NestJS modules

@@ -10,7 +10,7 @@ const navigation = [
   { label: "Home", href: "/home", icon: House },
   { label: "Learn", href: "/learn", icon: BookOpen },
   { label: "Practice", href: "/practice", icon: ClipboardCheck },
-  { label: "Ask Visora AI", href: "/ai", icon: BrainCircuit },
+  { label: "Ask Visóra AI", href: "/ai", icon: BrainCircuit },
   { label: "Community", href: "/community", icon: UsersRound },
   { label: "Profile", href: "/profile", icon: UserRound },
 ] as const;
@@ -21,8 +21,8 @@ export default function AppShell({ children, active }: { children: ReactNode; ac
       <aside className="app-sidebar">
         <div className="app-brand">
           <div className="app-brand-heading">
-            <Link href="/home" className="wordmark" aria-label="Visora home">
-              <img className="app-logo-mark" src="/assets/images/visora.png" alt="" /><span>Visora</span>
+            <Link href="/home" className="wordmark" aria-label="Visóra home">
+              <img className="app-logo-mark" src="/assets/images/visora.png" alt="" /><span>Visóra</span>
             </Link>
             <span className="app-brand-badge">STUDENT</span>
           </div>
@@ -47,7 +47,7 @@ export default function AppShell({ children, active }: { children: ReactNode; ac
 
       <main className="app-main" id="main-content">
         <header className="app-topbar">
-          <button className="search-box" type="button" aria-label="Search Visora">
+          <button className="search-box" type="button" aria-label="Search Visóra">
             <Search size={19} strokeWidth={1.8} aria-hidden="true" />
             <span>Search courses, materials, questions…</span>
             <kbd>Ctrl K</kbd>

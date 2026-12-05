@@ -1,4 +1,4 @@
-# Visora Asset Guidelines
+# Visóra Asset Guidelines
 
 ## Naming
 

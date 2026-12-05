@@ -5,11 +5,11 @@ export default function RegisterPage() {
   return (
     <main style={{ minHeight: "100vh", display: "grid", gridTemplateColumns: "minmax(0, 1fr) minmax(440px, 1fr)", background: "white" }}>
       <section style={{ padding: "28px 42px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
-        <Link href="/" className="wordmark" style={{ textDecoration: "none" }}><img className="app-logo-mark" src="/assets/images/visora.png" alt="" /><span>Visora</span></Link>
+        <Link href="/" className="wordmark" style={{ textDecoration: "none" }}><img className="app-logo-mark" src="/assets/images/visora.png" alt="" /><span>Visóra</span></Link>
         <div style={{ width: "min(440px, 100%)", margin: "auto", padding: "32px 0" }}>
           <SignUp forceRedirectUrl="/auth/continue" signInUrl="/login" />
         </div>
-        <span style={{ color: "var(--muted)", fontSize: 12 }}>© 2026 Visora</span>
+        <span style={{ color: "var(--muted)", fontSize: 12 }}>© 2026 Visóra</span>
       </section>
       <aside style={{ margin: 12, borderRadius: 18, background: "var(--brand-950)", color: "white", padding: 44, display: "flex", alignItems: "center" }}>
         <div>

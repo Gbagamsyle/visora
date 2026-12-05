@@ -14,13 +14,13 @@ const manrope = Manrope({
 });
 
 export const metadata = {
-  title: "Visora — Learn, prepare, and grow",
+  title: "Visóra — Learn, prepare, and grow",
   description: "An academic learning and student community platform for Optometry students.",
   manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "Visora",
+    title: "Visóra",
   },
   icons: {
     icon: [

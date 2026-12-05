@@ -1,4 +1,4 @@
-# Visora Design Documentation
+# Visóra Design Documentation
 
 Use these documents before creating or changing UI:
 

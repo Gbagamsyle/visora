@@ -1,4 +1,4 @@
-# Visora Design System
+# Visóra Design System
 
 ## 1. Product principles
 
@@ -13,7 +13,7 @@
 
 ### Wordmark
 
-Use **Visora** with the circular **V** brand mark. The mark must remain recognizable at favicon, navigation, and promotional sizes.
+Use **Visóra** with the circular **V** brand mark. The mark must remain recognizable at favicon, navigation, and promotional sizes.
 
 ### Brand colours
 

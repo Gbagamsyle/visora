@@ -122,7 +122,7 @@ export default function DashboardClient() {
             <p className="simple-dashboard-context"><GraduationCap size={16} /><span>{dashboard.academic.university}</span><span className="context-separator">/</span><span>{dashboard.academic.program}</span><span className="context-separator">/</span><span>{dashboard.academic.level}{dashboard.academic.semester ? ` · ${dashboard.academic.semester}` : ""}</span></p>
           ) : <p className="simple-dashboard-context">Your academic workspace</p>}
         </div>
-        <Link className="button button-primary simple-ai-cta" href="/ai"><Sparkles size={16} /> Ask Visora AI <ArrowUpRight size={15} /></Link>
+        <Link className="button button-primary simple-ai-cta" href="/ai"><Sparkles size={16} /> Ask Visóra AI <ArrowUpRight size={15} /></Link>
       </header>
 
       {error ? (
@@ -201,10 +201,10 @@ export default function DashboardClient() {
             <aside className="simple-dashboard-aside">
               <section className="simple-ai-card">
                 <span className="simple-ai-icon"><BrainCircuit size={19} /></span>
-                <span className="simple-section-label">VISORA AI</span>
+                <span className="simple-section-label">VISÓRA AI</span>
                 <h2>Need a concept explained?</h2>
                 <p>Get a clear, course-aware explanation whenever you need another perspective.</p>
-                <Link href="/ai">Ask Visora AI <ArrowRight size={15} /></Link>
+                <Link href="/ai">Ask Visóra AI <ArrowRight size={15} /></Link>
               </section>
 
               <section className="simple-practice-card">
