@@ -77,4 +77,18 @@
   .profile-academic-details{
     grid-template-columns:minmax(0,1fr);
   }
+  .profile-side-column{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    align-items:stretch;
+  }
+  .profile-side-column>.profile-section-card{
+    min-width:0;
+  }
+  .profile-side-column .profile-academic-card h2,
+  .profile-side-column .profile-academic-card>p{
+    overflow-wrap:anywhere;
+  }
+  .profile-side-column .profile-preferences{
+    grid-column:1/-1;
+  }
 }
